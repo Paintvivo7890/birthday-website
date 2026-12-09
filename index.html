@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Little Something for You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="movie" aria-label="Birthday animation">
+    <!-- Scene 1: floating heart -->
+    <section class="scene intro">
+<p class="eyebrow">a little something for Mhee mhee</p>
+      <div class="heart-wrap">
+        <div class="heart">♥</div>
+        <span class="shine"></span>
+        <span class="heart-crack"></span>
+      </div>
+      <div class="archery" aria-hidden="true">
+        <svg viewBox="0 0 520 390" class="bow-art">
+          <defs>
+            <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffd18a"/><stop offset=".48" stop-color="#f39a43"/><stop offset="1" stop-color="#b95d36"/>
+            </linearGradient>
+            <linearGradient id="shaft" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#8e3f48"/><stop offset=".5" stop-color="#c65e69"/><stop offset="1" stop-color="#7d303e"/>
+            </linearGradient>
+            <linearGradient id="heartTip" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ff8a8b"/><stop offset="1" stop-color="#ef3f56"/>
+            </linearGradient>
+          </defs>
+          <!-- bow body, placed diagonally like the supplied reference -->
+          <path d="M105 22 C160 105 253 92 278 176 C302 251 230 302 183 356"
+                fill="none" stroke="#713d35" stroke-width="25" stroke-linecap="round"/>
+          <path d="M105 22 C160 105 253 92 278 176 C302 251 230 302 183 356"
+                fill="none" stroke="url(#wood)" stroke-width="17" stroke-linecap="round"/>
+          <path d="M113 31 C165 108 245 105 264 178" fill="none" stroke="#ffe3ad" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+          <!-- taut string -->
+          <path d="M105 22 L183 356" stroke="#80504a" stroke-width="3" fill="none"/>
+          <!-- arrow shaft, points from lower-left toward the center -->
+          <g class="flying-arrow">
+            <path d="M14 308 L390 145" stroke="#713d35" stroke-width="12" stroke-linecap="round"/>
+            <path d="M14 308 L390 145" stroke="url(#shaft)" stroke-width="7" stroke-linecap="round"/>
+            <path d="M30 301 L75 282" stroke="#ffd0c9" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- heart-shaped arrowhead -->
+            <path d="M388 145 C370 128 382 103 402 108 C414 111 417 123 418 127 C424 113 440 107 451 118 C466 134 449 155 418 175 C405 165 395 155 388 145Z"
+                  fill="url(#heartTip)" stroke="#8c3d45" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M400 119 Q407 113 414 121" stroke="#ffd9d4" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <!-- feather fletching -->
+            <path d="M18 307 L-10 287 L1 316 L-19 333 L18 318Z" fill="#bd6475" stroke="#713d35" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M18 307 L-1 327" stroke="#f4c1bc" stroke-width="3"/>
+          </g>
+        </svg>
+        <span class="arrow-spark"></span>
+      </div>
+      <div class="burst" aria-hidden="true">
+        <i>♥</i><i>✦</i><i>♥</i><i>✧</i><i>✿</i><i>♥</i><i>✦</i><i>✧</i>
+      </div>
+      <p class="tiny">MAKE A WISH</p>
+    </section>
+
+    <!-- Scene 2: birthday title -->
+    <section class="scene birthday">
+<p class="eyebrow">make a wish...</p>
+      <h1>Happy<br>Birthday</h1>
+      <p class="signature">to someone very special</p>
+    </section>
+
+    <!-- Scene 3: tree grows and blooms -->
+    <section class="scene garden">
+<div class="glow"></div>
+      <p class="garden-note">... make it count</p>
+      <h2><span>Happy</span> <span>Birthday</span></h2>
+      <p class="garden-sub">may all your wishes bloom</p>
+      <div class="tree">
+        <svg class="branches" viewBox="0 0 360 430" role="img" aria-label="A tree growing branches">
+          <path class="trunk" d="M180 430 C177 360 183 300 180 240 C178 205 180 166 180 125"/>
+          <path class="branch" d="M180 260 C148 230 128 202 111 164"/>
+          <path class="branch" d="M180 280 C210 247 229 219 247 178"/>
+          <path class="branch" d="M180 220 C151 194 145 164 142 126"/>
+          <path class="branch" d="M180 204 C207 181 218 151 221 117"/>
+          <path class="branch" d="M111 164 C92 151 83 132 78 108"/>
+          <path class="branch" d="M111 164 C119 137 119 116 112 94"/>
+          <path class="branch" d="M247 178 C269 162 279 142 284 116"/>
+          <path class="branch" d="M247 178 C236 148 240 124 252 98"/>
+          <path class="branch" d="M142 126 C128 108 128 86 135 65"/>
+          <path class="branch" d="M221 117 C238 97 240 78 233 56"/>
+          <path class="branch" d="M180 125 C166 102 169 78 180 51"/>
+        </svg>
+
+        <div class="heart-canopy" aria-hidden="true">
+          <i class="leaf l1"></i><i class="leaf l2"></i><i class="leaf l3"></i><i class="leaf l4"></i>
+          <i class="leaf l5"></i><i class="leaf l6"></i><i class="leaf l7"></i><i class="leaf l8"></i>
+          <i class="leaf l9"></i><i class="leaf l10"></i><i class="leaf l11"></i><i class="leaf l12"></i>
+          <i class="leaf l13"></i><i class="leaf l14"></i><i class="leaf l15"></i><i class="leaf l16"></i>
+          <i class="leaf l17"></i><i class="leaf l18"></i><i class="leaf l19"></i><i class="leaf l20"></i>
+          <i class="leaf l21"></i><i class="leaf l22"></i><i class="leaf l23"></i><i class="leaf l24"></i>
+          <i class="leaf l25"></i><i class="leaf l26"></i><i class="leaf l27"></i><i class="leaf l28"></i>
+          <i class="leaf l29"></i><i class="leaf l30"></i><i class="leaf l31"></i><i class="leaf l32"></i>
+        </div>
+        <div class="blossoms" aria-hidden="true">
+          <!-- flower clusters arranged as a heart canopy -->
+          <span class="bloom b1">✿</span><span class="bloom b2">✿</span><span class="bloom b3">✿</span>
+          <span class="bloom b4">✿</span><span class="bloom b5">✿</span><span class="bloom b6">✿</span>
+          <span class="bloom b7">✿</span><span class="bloom b8">✿</span><span class="bloom b9">✿</span>
+          <span class="bloom b10">✿</span><span class="bloom b11">✿</span><span class="bloom b12">✿</span>
+          <span class="bloom b13">✿</span><span class="bloom b14">✿</span><span class="bloom b15">✿</span>
+          <span class="bloom b16">✿</span><span class="bloom b17">✿</span><span class="bloom b18">✿</span>
+          <span class="bloom b19">✿</span><span class="bloom b20">✿</span><span class="bloom b21">✿</span>
+          <span class="bloom b22">✿</span><span class="bloom b23">✿</span><span class="bloom b24">✿</span>
+          <span class="bloom b25">✿</span><span class="bloom b26">✿</span><span class="bloom b27">✿</span>
+          <span class="bloom b28">✿</span><span class="bloom b29">✿</span><span class="bloom b30">✿</span>
+          <span class="bloom b31">✿</span><span class="bloom b32">✿</span><span class="bloom b33">✿</span>
+          <span class="bloom b34">✿</span><span class="bloom b35">✿</span><span class="bloom b36">✿</span>
+          <span class="bloom b37">✿</span><span class="bloom b38">✿</span><span class="bloom b39">✿</span>
+          <span class="bloom b40">✿</span><span class="bloom b41">✿</span><span class="bloom b42">✿</span>
+          <span class="bloom b43">✿</span><span class="bloom b44">✿</span><span class="bloom b45">✿</span>
+          <span class="bloom b46">✿</span><span class="bloom b47">✿</span><span class="bloom b48">✿</span>
+          <span class="bloom b49">✿</span><span class="bloom b50">✿</span><span class="bloom b51">✿</span><span class="bloom b52">✿</span><span class="bloom b53">✿</span><span class="bloom b54">✿</span><span class="bloom b55">✿</span><span class="bloom b56">✿</span><span class="bloom b57">✿</span><span class="bloom b58">✿</span><span class="bloom b59">✿</span><span class="bloom b60">✿</span><span class="bloom b61">✿</span><span class="bloom b62">✿</span><span class="bloom b63">✿</span><span class="bloom b64">✿</span><span class="bloom b65">✿</span><span class="bloom b66">✿</span><span class="bloom b67">✿</span><span class="bloom b68">✿</span><span class="bloom b69">✿</span><span class="bloom b70">✿</span><span class="bloom b71">✿</span><span class="bloom b72">✿</span><span class="bloom b73">✿</span><span class="bloom b74">✿</span><span class="bloom b75">✿</span><span class="bloom b76">✿</span><span class="bloom b77">✿</span><span class="bloom b78">✿</span><span class="bloom b79">✿</span><span class="bloom b80">✿</span><span class="bloom b81">✿</span><span class="bloom b82">✿</span><span class="bloom b83">✿</span><span class="bloom b84">✿</span><span class="bloom b85">✿</span><span class="bloom b86">✿</span><span class="bloom b87">✿</span><span class="bloom b88">✿</span><span class="bloom b89">✿</span><span class="bloom b90">✿</span><span class="bloom b91">✿</span><span class="bloom b92">✿</span><span class="bloom b93">✿</span><span class="bloom b94">✿</span><span class="bloom b95">✿</span><span class="bloom b96">✿</span>
+        </div>
+      </div>
+      <div class="petal-fall" aria-hidden="true">
+        <i>✿</i><i>✿</i><i>·</i><i>✿</i><i>·</i><i>✿</i><i>·</i><i>✿</i><i>·</i>
+      </div>
+      <div class="end-message">
+        <p>for you my teddy bear, with love</p>
+        <label for="show-video" class="watch">A little video for you <span>♥</span> <small class="click-hint">Click here to watch ♡</small></label>
+      </div>
+    </section>
+  </main>
+
+  <!-- HTML-only interaction: the only click is to reveal/play the video -->
+  <input type="checkbox" id="show-video" class="video-toggle">
+ <section class="video-modal">
+  <div class="video-card">
+    <label for="show-video" class="close" aria-label="Close">×</label>
+
+    <p class="video-title">Rak mhee mhee nakub</p>
+
+    <div class="video-container">
+      <iframe
+        src="https://www.youtube.com/embed/L3zpCI6YMPQ"
+        title="A little memory, just for you"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <p class="love-message">
+      Thank you for being born, so I could love you. ♡
+    </p>
+
+    <p class="video-caption">made with love ♡</p>
+  </div>
+</section>
+</body>
+</html>
